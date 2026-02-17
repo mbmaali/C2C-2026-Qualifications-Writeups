@@ -1,0 +1,68 @@
+Nope.
+blocks 20 chunks 44
+pre i 0 keys 2498 dt 21.05
+pre i 1 keys 17758 dt 21.33
+pre i 2 keys 1280 dt 21.57
+pre i 3 keys 2537 dt 21.61
+pre i 4 keys 14583 dt 21.67
+pre i 5 keys 17745 dt 21.44
+pre i 6 keys 2554 dt 21.53
+pre i 7 keys 17753 dt 21.44
+precomputed all in 171.64 s
+chunk 1 key 2faabd1b184b
+chunk 2 key ecb15d02ddc6
+chunk 3 key 0e9d0e110d7d
+chunk 4 key ea6231ec724e
+chunk 5 key e13c555256df
+chunk 6 key 3e4590884886
+chunk 7 key 69b550445add
+chunk 8 key 004811b5faca
+chunk 9 key 3a30aaffffae
+chunk 10 key 1cc864e0bb0b
+chunk 11 key e1ea5578aada
+chunk 12 key 2ad849b9dfc6
+chunk 13 key 7104763450cc
+chunk 14 key d3eb028482a4
+chunk 15 key e2af1e2b4be6
+chunk 16 key 34e0b85cc712
+chunk 17 key c6b339ded761
+chunk 18 key 812d3428b348
+chunk 19 key 0c27b9bc3c40
+chunk 20 key a372bc01446b
+chunk 21 key a277bb91b819
+chunk 22 key 4cb38068c9f0
+chunk 23 key 1bdc66c5efae
+chunk 24 key fdf27a8f9492
+chunk 25 key 67d4f67b4f58
+chunk 26 key e632deea343f
+chunk 27 key ad5c9f38c95f
+chunk 28 key 801640af7113
+chunk 29 key fc331e7db1d6
+chunk 30 key 4bf1a619ef45
+chunk 31 key 407039b88da9
+chunk 32 key 5a293984af67
+chunk 33 key b671f6cef6d9
+chunk 34 key 539a879d92e8
+chunk 35 key 63c4f4fcb020
+chunk 36 key c211ad76a4e6
+chunk 37 key 587a1c543da5
+chunk 38 key b5b5685030d9
+chunk 39 key 53ad6bf363ce
+chunk 40 key 5dc9e0dab298
+chunk 41 key cc21620508a2
+chunk 42 key 52809896deff
+chunk 43 key 306953975858
+chunk 44 key 585858585858
+hex stream len 528
+x_padded len 264
+pad 0 len 256 repr b'YE\xae\xa3=\x0c\xf5(\xc1\x17\x04\xed\xb6X\xf7\xa4\xf9a\x92\rI\x90\xaf\x86\xd1\x93\x101t\x8b=\xd0'
+pad 1 len 256 repr b'%4\xe9\xe8\x89\xb1%\xa3M\x18\x1d\x18(\x83\xf49_\xab\x07\x11\xf1\xb1\xceCq\x13+\x8f\x8b\x00\xa4\x07'
+pad 2 len 256 repr b">\xd6\xb38m\xc7Y4\x94\xf2\xdb\x0c\xea}\x81'\xfd;\x14P\xfc\x816\x81\x14\xa51\xa4.\xaa\xd6u"
+pad 3 len 256 repr b'\x05\xd2\x17\xd9\xd5\xd6\xa8SY\x82\xad\xbc\xa1\xd1\xd6;\x937\xfe`\xe5\x10\xa13\xb4\xdaD\xb8\xf3\xa6\x86\xc4'
+pad 4 len 256 repr b"f'\x89v\xea\xbb\xea<\xc3^\xbc\x18;\xc3\x99GC\xe5\x02\xa4c(@\x1b\nim\x1d\x08\x17c^"
+pad 5 len 256 repr b'WSKIk\xedh\xad\xbb\x13:\xe0\x9e]\x8c2\x01\xda\x88}\t\x9c\x0f\xf8\xd7iK\xb9N\x80\x9d\x84'
+pad 6 len 256 repr b'f\x81\x0c\x8eSJ\xcb\xea\xd1\xf8;\xd8\xbc\x8f5\xdc=Rn\xe5\xcc\\\x10\xa0U\xd9\xdb\xcf\xfa\xea}\xb1'
+pad 7 len 256 repr b'"\x9e\xa0\xb8\x91\xc3\x9c\xa9\t\x8fR\x9f\x13M\xbbn\xd1\xa7\x15T\x92)\xf4\xc42\xbeR\xc1h\x8cf\xe2'
+pad 8 len 69 repr b"C2C{D0n'7_r0ll_y0Ur_0wN_pr0t3c7t"
+FLAG C2C{D0n'7_r0ll_y0Ur_0wN_pr0t3c7t10n_d5714190225e53466c7f804798419716}
+done in 176.02 s

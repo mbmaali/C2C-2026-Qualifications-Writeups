@@ -1,0 +1,11 @@
+pwd && ls -la
+rg --files
+sed -n '746380,747360p' il2cpp_dump/dump.cs
+sed -n '747360,748260p' il2cpp_dump/dump.cs
+sed -n '1105960,1106175p' il2cpp_dump/script.json
+llvm-objdump-18 -d --start-address=0x1e20670 --stop-address=0x1e20940 extracted/lib/arm64-v8a/libil2cpp.so | sed -n '1,320p'
+llvm-objdump-18 -d --start-address=0x1e1eb18 --stop-address=0x1e1ee90 extracted/lib/arm64-v8a/libil2cpp.so | sed -n '1,380p'
+readelf -S extracted/lib/arm64-v8a/libil2cpp.so | sed -n '1,120p'
+readelf -r extracted/lib/arm64-v8a/libil2cpp.so | rg '000003f05920|000003f05980|000003f05af8|000003f05b18|000003f05b30|000003f05b70|000003f05b78|000003f05b80|000003f05b88|000003f05c40|000003f05c78|000003f05cd0|000003f05ce0'
+.venv/bin/python -m pip install UnityPy -q
+.venv/bin/python submission_final_official/solve.py --data extracted/assets/bin/Data/data.unity3d | tee submission_final_official/proof.txt

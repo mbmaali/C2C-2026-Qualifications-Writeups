@@ -1,0 +1,2 @@
+› this is a ctf challenge, challenge details : not-malicious-extension is used to evolve python into protected-python.
+  try to solve it    flag format is C2C{}  if needed

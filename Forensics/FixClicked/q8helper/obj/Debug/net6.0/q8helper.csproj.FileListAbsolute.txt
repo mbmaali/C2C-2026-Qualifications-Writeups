@@ -1,0 +1,15 @@
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/bin/Debug/net6.0/q8helper
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/bin/Debug/net6.0/q8helper.deps.json
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/bin/Debug/net6.0/q8helper.runtimeconfig.json
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/bin/Debug/net6.0/q8helper.dll
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/bin/Debug/net6.0/q8helper.pdb
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.csproj.AssemblyReference.cache
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.GeneratedMSBuildEditorConfig.editorconfig
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.AssemblyInfoInputs.cache
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.AssemblyInfo.cs
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.csproj.CoreCompileInputs.cache
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.dll
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/refint/q8helper.dll
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.pdb
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/q8helper.genruntimeconfig.cache
+/home/kali/1pc_tf_attack_chain_writeup/q8helper/obj/Debug/net6.0/ref/q8helper.dll

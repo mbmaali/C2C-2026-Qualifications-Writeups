@@ -1,0 +1,13 @@
+# Recon (used in chat)
+(echo | nc challenges.1pc.tf 22091) | head -n 120
+curl -sS --max-time 10 http://challenges.1pc.tf:22091/api/frame | head -c 4000
+curl -sS --max-time 10 http://challenges.1pc.tf:22091/api/recent/3 | head -c 4000
+curl -sS --max-time 10 -i http://challenges.1pc.tf:22091/ | head -n 40
+
+# Decompilation (used in chat)
+dotnet tool install --global ilspycmd --version 8.2.0.7535
+~/.dotnet/tools/ilspycmd -o decomp project.dll
+
+# Fresh-instance exploit confirmation (used in chat)
+cd official_submission_45888
+./solve.py challenges.1pc.tf:45888 | tee proof_of_exploit.txt

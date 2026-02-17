@@ -1,0 +1,61 @@
+name=x1III
+argcount=1 posonly=0 kwonly=0 nlocals=2 stack=4 flags=3
+filename='' name='x1III1III1I1II1I11II11111' qualname='x1III1III1I1II1I11II11111' firstlineno=78
+consts= (None, 7, 8, 1, 'big')
+names= ('bit_length', 'to_bytes')
+varnames= ('n', 'xzZZZzZZzZzzzzzzzzzZzzZzZ')
+freevars= ()
+cellvars= ()
+
+INSTRUCTIONS
+0000 RESUME                       
+0002 LOAD_FAST                    n
+0004 LOAD_METHOD                  bit_length
+0006 CACHE                        
+0008 CACHE                        
+0010 CACHE                        
+0012 CACHE                        
+0014 CACHE                        
+0016 CACHE                        
+0018 CACHE                        
+0020 CACHE                        
+0022 CACHE                        
+0024 CACHE                        
+0026 PRECALL                      
+0028 CACHE                        
+0030 CALL                         
+0032 CACHE                        
+0034 CACHE                        
+0036 CACHE                        
+0038 CACHE                        
+0040 LOAD_CONST                   7
+0042 BINARY_OP                    +
+0044 CACHE                        
+0046 LOAD_CONST                   8
+0048 BINARY_OP                    //
+0050 CACHE                        
+0052 JUMP_IF_TRUE_OR_POP          to 56
+0054 LOAD_CONST                   1
+0056 STORE_FAST                   xzZZZzZZzZzzzzzzzzzZzzZzZ
+0058 LOAD_FAST                    n
+0060 LOAD_METHOD                  to_bytes
+0062 CACHE                        
+0064 CACHE                        
+0066 CACHE                        
+0068 CACHE                        
+0070 CACHE                        
+0072 CACHE                        
+0074 CACHE                        
+0076 CACHE                        
+0078 CACHE                        
+0080 CACHE                        
+0082 LOAD_FAST                    xzZZZzZZzZzzzzzzzzzZzzZzZ
+0084 LOAD_CONST                   "big"
+0086 PRECALL                      
+0088 CACHE                        
+0090 CALL                         
+0092 CACHE                        
+0094 CACHE                        
+0096 CACHE                        
+0098 CACHE                        
+0100 RETURN_VALUE                 

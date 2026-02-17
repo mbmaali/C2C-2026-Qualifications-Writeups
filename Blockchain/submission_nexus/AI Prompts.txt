@@ -1,0 +1,5 @@
+› ctf challenge, you have all the files in the directory, here is challenge details : The essence of nexus.
+
+  Start challenge from: http://challenges.1pc.tf:50000/c2c2026-quals-blockchain-nexus
+
+  solve it.

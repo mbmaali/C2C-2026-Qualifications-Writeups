@@ -1,0 +1,6 @@
+› this is a ctf challenge, cryptography. challenge details: big guy pants ok        solve it locally, when u have the
+  method to solve it and u are sure 100% i will give you the instance. you can start now.
+
+› challenges.1pc.tf:23943   connect using nc
+
+› the flag starts with C2C    and use pwntools!!!!!!

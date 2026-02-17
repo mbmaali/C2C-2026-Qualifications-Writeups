@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "khnnRjBSuWQHBcaRU5VIENCMylPYyl+RVF1KA8mNySYBDJFG0LnceezMk2oPNreW7OL5s/OSjsuxOkSNmFJmVQ==",
+  "success": true,
+  "projectFilePath": "/home/kali/1pc_tf_attack_chain_writeup/q8helper/q8helper.csproj",
+  "expectedPackageFiles": [
+    "/home/kali/.nuget/packages/microsoft.netcore.app.ref/6.0.8/microsoft.netcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/kali/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.8/microsoft.aspnetcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/kali/.nuget/packages/microsoft.netcore.app.host.linux-x64/6.0.8/microsoft.netcore.app.host.linux-x64.6.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

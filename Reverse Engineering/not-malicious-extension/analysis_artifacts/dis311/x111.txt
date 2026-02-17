@@ -1,0 +1,121 @@
+name=x111
+argcount=2 posonly=0 kwonly=0 nlocals=4 stack=10 flags=3
+filename='' name='x11111II1I1I11II11III11I1' qualname='x11111II1I1I11II11III11I1' firstlineno=78
+consts= (None, b'', 'big')
+names= ('range', 'len', 'bytes', 'int', 'from_bytes')
+varnames= ('a', 'b', 'c', 'i')
+freevars= ()
+cellvars= ()
+
+INSTRUCTIONS
+0000 RESUME                       
+0002 LOAD_CONST                   b''
+0004 STORE_FAST                   c
+0006 LOAD_GLOBAL                  NULL + range
+0008 CACHE                        
+0010 CACHE                        
+0012 CACHE                        
+0014 CACHE                        
+0016 CACHE                        
+0018 LOAD_GLOBAL                  NULL + len
+0020 CACHE                        
+0022 CACHE                        
+0024 CACHE                        
+0026 CACHE                        
+0028 CACHE                        
+0030 LOAD_FAST                    a
+0032 PRECALL                      
+0034 CACHE                        
+0036 CALL                         
+0038 CACHE                        
+0040 CACHE                        
+0042 CACHE                        
+0044 CACHE                        
+0046 PRECALL                      
+0048 CACHE                        
+0050 CALL                         
+0052 CACHE                        
+0054 CACHE                        
+0056 CACHE                        
+0058 CACHE                        
+0060 GET_ITER                     
+0062 FOR_ITER                     to 168
+0064 STORE_FAST                   i
+0066 LOAD_FAST                    c
+0068 LOAD_GLOBAL                  NULL + bytes
+0070 CACHE                        
+0072 CACHE                        
+0074 CACHE                        
+0076 CACHE                        
+0078 CACHE                        
+0080 LOAD_FAST                    a
+0082 LOAD_FAST                    i
+0084 BINARY_SUBSCR                
+0086 CACHE                        
+0088 CACHE                        
+0090 CACHE                        
+0092 CACHE                        
+0094 LOAD_FAST                    b
+0096 LOAD_FAST                    i
+0098 LOAD_GLOBAL                  NULL + len
+0100 CACHE                        
+0102 CACHE                        
+0104 CACHE                        
+0106 CACHE                        
+0108 CACHE                        
+0110 LOAD_FAST                    b
+0112 PRECALL                      
+0114 CACHE                        
+0116 CALL                         
+0118 CACHE                        
+0120 CACHE                        
+0122 CACHE                        
+0124 CACHE                        
+0126 BINARY_OP                    %
+0128 CACHE                        
+0130 BINARY_SUBSCR                
+0132 CACHE                        
+0134 CACHE                        
+0136 CACHE                        
+0138 CACHE                        
+0140 BINARY_OP                    ^
+0142 CACHE                        
+0144 BUILD_LIST                   
+0146 PRECALL                      
+0148 CACHE                        
+0150 CALL                         
+0152 CACHE                        
+0154 CACHE                        
+0156 CACHE                        
+0158 CACHE                        
+0160 BINARY_OP                    +=
+0162 CACHE                        
+0164 STORE_FAST                   c
+0166 JUMP_BACKWARD                to 62
+0168 LOAD_GLOBAL                  int
+0170 CACHE                        
+0172 CACHE                        
+0174 CACHE                        
+0176 CACHE                        
+0178 CACHE                        
+0180 LOAD_METHOD                  from_bytes
+0182 CACHE                        
+0184 CACHE                        
+0186 CACHE                        
+0188 CACHE                        
+0190 CACHE                        
+0192 CACHE                        
+0194 CACHE                        
+0196 CACHE                        
+0198 CACHE                        
+0200 CACHE                        
+0202 LOAD_FAST                    c
+0204 LOAD_CONST                   "big"
+0206 PRECALL                      
+0208 CACHE                        
+0210 CALL                         
+0212 CACHE                        
+0214 CACHE                        
+0216 CACHE                        
+0218 CACHE                        
+0220 RETURN_VALUE                 

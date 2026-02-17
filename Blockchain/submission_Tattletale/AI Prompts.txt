@@ -1,0 +1,9 @@
+› ctf challenge, all files of the challenge are in the directory, here is the challenge details : Apparently I have
+  just suspected that this serizawa binary is a malware .. I was just so convinced that a friend of mine who was super
+  inactive suddenly goes online today and tell me that this binary will help me to boost my Linux performance.
+
+  Now that I realized something's wrong.
+
+  Note: This is a reverse engineering and forensic combined theme challenge. Don't worry, the malware is not
+  destructive, not like the other challenge. Once you realized what does the malware do, you'll know how the other 2
+  files are correlated. Enjoy warming up with this easy one!

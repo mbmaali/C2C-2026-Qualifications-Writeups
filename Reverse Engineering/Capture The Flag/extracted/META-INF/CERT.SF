@@ -1,0 +1,86 @@
+Signature-Version: 1.0
+Created-By: Android Gradle 8.7.2
+SHA-256-Digest-Manifest: 58eqVj/ULhkzXbU3kBVgBNMrKe7u8zT0z8VO9Z7RlIw=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: 5X5Vm4HshjUpi80J2YWrMxZamBRaxxQY39oZ2HdIHRw=
+
+Name: META-INF/com.android.games.engine.build_fingerprint
+SHA-256-Digest: qMFzVkm8kHTYzUgNotoZVT6rzOfLsFfjFXHp923cnao=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: kP/X3HlWwYTAXttf83X8ebFcxLKickHBZym8CorV6wQ=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: bGPYrKSsmb5tpmtltqs82gWayRJtXwCM3VXJFk8mnb8=
+
+Name: assets/bin/Data/Managed/Metadata/global-metadata.dat
+SHA-256-Digest: e7Hvg/z1RnTNduspXJ4bp2NTwKOLWfzMb0ZHKJZgRUI=
+
+Name: assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat
+SHA-256-Digest: YDrQxP+U0yOIvIJbkgQiTKYFz7XPWoekRyh24ezbP20=
+
+Name: assets/bin/Data/Resources/unity default resources
+SHA-256-Digest: SjNPuY0bqbMCeMULw7sen0gquAJRVgtHWQS1uErlLSM=
+
+Name: assets/bin/Data/RuntimeInitializeOnLoads.json
+SHA-256-Digest: 2Us7NJZrvgzWvf1X/59RTsjO6WQgmjt6aEbUfVlyCgA=
+
+Name: assets/bin/Data/ScriptingAssemblies.json
+SHA-256-Digest: XjPGN7OiyCxpsofEKr92V3xxhh7Z8Tj3xU4AbO6bMMI=
+
+Name: assets/bin/Data/boot.config
+SHA-256-Digest: axSBTQnuLZEFi7E7ZI4RrnW7fithS0GhlscFnu596j0=
+
+Name: assets/bin/Data/data.unity3d
+SHA-256-Digest: TtTNYERZoyIyDUUCE9Hb0jtgHV9FYRE6K/Nhz8bdnag=
+
+Name: assets/bin/Data/sharedassets0.resource
+SHA-256-Digest: qH0a/dR1hSugEajEXCFBYPMS73JSkVMfehzrVfeWkd4=
+
+Name: assets/bin/Data/unity_app_guid
+SHA-256-Digest: 2YulF3J0QrVGBlBpQr8rZrTNQDh79oV7oGLAqu8Ddgs=
+
+Name: classes.dex
+SHA-256-Digest: qm2FI+akN60/v0SQYQnz2eLJxddSIUZOkYS3ehfXd8g=
+
+Name: classes2.dex
+SHA-256-Digest: pVDdGcx5mCN0nJKkY+rxSVidz2dDekGWul5aAR8IzoU=
+
+Name: lib/arm64-v8a/lib_burst_generated.so
+SHA-256-Digest: DwDh4GK+nS1LR1om7znfTMkpYR/N2bXk0S9NClsPKJc=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA-256-Digest: 9bnI+f7lR1T7eAijb4Py3JwXI1VsFfqtFvNLI1SkFC8=
+
+Name: lib/arm64-v8a/libil2cpp.so
+SHA-256-Digest: 80yDg0wL6D/xK0uLUYVqvDv/d5n3Vl3M+mRo3a2bGfg=
+
+Name: lib/arm64-v8a/libmain.so
+SHA-256-Digest: sD1Xtgt9e+TNp5v3d7kv/YLkib0DZ2jPoo3DiZanByY=
+
+Name: lib/arm64-v8a/libswappywrapper.so
+SHA-256-Digest: 9ezbpHJYS+ovMWjqV15DTW58fS/c4S0UlmnEaR3KYuA=
+
+Name: lib/arm64-v8a/libunity.so
+SHA-256-Digest: RVolKyx61ceb8Xa7U2+3zNGSmc5ztOeXCTkwmeXBAEw=
+
+Name: res/3z.png
+SHA-256-Digest: +3oeNjtDE2VBeBdpp7GV5yJ7mqV1hxmuYPH0xGPy8GQ=
+
+Name: res/QZ.png
+SHA-256-Digest: XWluKXNKPNnbzYZ2h5sJeyHf0CWnt9jlBdD0F9mIopQ=
+
+Name: res/Qu.xml
+SHA-256-Digest: o8nc60s/sp5uVTrkjsbJ3KLrQVe6203S3bCz9u30XzY=
+
+Name: res/W5.png
+SHA-256-Digest: 4mK7SCWkBBrcN/eRdPU2mtGvTfS+h4DZDcG4f2xak1M=
+
+Name: res/hH.xml
+SHA-256-Digest: KomAGKM6ueB7LyocvxoL91OWDzctpL/xKrTKtSKVm9c=
+
+Name: resources.arsc
+SHA-256-Digest: TSrcq04UeVqnTI2LUBkHqLC0cI/pC+Qw5HjH+sc91B0=
+

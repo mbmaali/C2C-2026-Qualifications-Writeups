@@ -1,0 +1,14 @@
+[+] PoW solved
+[+] RPC: http://challenges.1pc.tf:31968/6af006dd-1ab7-471a-b73c-4fb95de30a9e
+[+] Setup: 0xBf94ebF9c6cc7f1E64951F7CD43FAbfC04c04357
+[+] Essence: 0xE090994aeE07fFeEDc6c5074888a1aa58D00B0fF
+[+] Nexus: 0xfF876c28a965aEAE31D1C96aa77DEEd0e15fb746
+[+] tx: 0x5226eb5179da7767ce084e765ba056e0eb66b38514bb0e2c3719a4363bb9cf4b
+[+] tx: 0x6994bc711c8d24201f115d57ec5233f39f5e646bdf0d7451e4234ccff2603b45
+[+] tx: 0xd2ef15754c8f06f91da0693934e594bfeba042b274c4c3e4948572b8539f51f9
+[+] tx: 0x24de3ec0ad0b12ca45b3e9566af5b54deeeed8c3faa15d049f23feb52290e095
+[+] tx: 0x5e0901a2d5d99b885a7d76212f0aefbfb0da9491d949e3bbe369d547c20cefb7
+[+] player balance: 20380000000000000000000
+[+] isSolved: True
+[+] /flag: {"flag":"C2C{the_essence_of_nexus_is_donation_hahahaha}","message":"Congratulations!","success":true}
+

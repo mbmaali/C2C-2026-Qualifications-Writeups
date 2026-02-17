@@ -1,0 +1,203 @@
+name=f3
+argcount=2 posonly=0 kwonly=0 nlocals=4 stack=8 flags=3
+filename='' name='f3' qualname='f3' firstlineno=143
+consts= (None, b'\x00', 0)
+names= ('len', 'x1II11I1I11II11111IIIIII1', 'ljust', 'bytearray', 'range', 'f2', 'bytes')
+varnames= ('pt', 'key', 'out', 'off')
+freevars= ()
+cellvars= ()
+
+INSTRUCTIONS
+0000 RESUME                       
+0002 LOAD_GLOBAL                  NULL + len
+0004 CACHE                        
+0006 CACHE                        
+0008 CACHE                        
+0010 CACHE                        
+0012 CACHE                        
+0014 LOAD_FAST                    pt
+0016 PRECALL                      
+0018 CACHE                        
+0020 CALL                         
+0022 CACHE                        
+0024 CACHE                        
+0026 CACHE                        
+0028 CACHE                        
+0030 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0032 CACHE                        
+0034 CACHE                        
+0036 CACHE                        
+0038 CACHE                        
+0040 CACHE                        
+0042 BINARY_OP                    %
+0044 CACHE                        
+0046 POP_JUMP_FORWARD_IF_FALSE    to 182
+0048 LOAD_FAST                    pt
+0050 LOAD_METHOD                  ljust
+0052 CACHE                        
+0054 CACHE                        
+0056 CACHE                        
+0058 CACHE                        
+0060 CACHE                        
+0062 CACHE                        
+0064 CACHE                        
+0066 CACHE                        
+0068 CACHE                        
+0070 CACHE                        
+0072 LOAD_GLOBAL                  NULL + len
+0074 CACHE                        
+0076 CACHE                        
+0078 CACHE                        
+0080 CACHE                        
+0082 CACHE                        
+0084 LOAD_FAST                    pt
+0086 PRECALL                      
+0088 CACHE                        
+0090 CALL                         
+0092 CACHE                        
+0094 CACHE                        
+0096 CACHE                        
+0098 CACHE                        
+0100 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0102 CACHE                        
+0104 CACHE                        
+0106 CACHE                        
+0108 CACHE                        
+0110 CACHE                        
+0112 LOAD_GLOBAL                  NULL + len
+0114 CACHE                        
+0116 CACHE                        
+0118 CACHE                        
+0120 CACHE                        
+0122 CACHE                        
+0124 LOAD_FAST                    pt
+0126 PRECALL                      
+0128 CACHE                        
+0130 CALL                         
+0132 CACHE                        
+0134 CACHE                        
+0136 CACHE                        
+0138 CACHE                        
+0140 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0142 CACHE                        
+0144 CACHE                        
+0146 CACHE                        
+0148 CACHE                        
+0150 CACHE                        
+0152 BINARY_OP                    %
+0154 CACHE                        
+0156 BINARY_OP                    -
+0158 CACHE                        
+0160 BINARY_OP                    +
+0162 CACHE                        
+0164 LOAD_CONST                   b'\x00'
+0166 PRECALL                      
+0168 CACHE                        
+0170 CALL                         
+0172 CACHE                        
+0174 CACHE                        
+0176 CACHE                        
+0178 CACHE                        
+0180 STORE_FAST                   pt
+0182 LOAD_GLOBAL                  NULL + bytearray
+0184 CACHE                        
+0186 CACHE                        
+0188 CACHE                        
+0190 CACHE                        
+0192 CACHE                        
+0194 PRECALL                      
+0196 CACHE                        
+0198 CALL                         
+0200 CACHE                        
+0202 CACHE                        
+0204 CACHE                        
+0206 CACHE                        
+0208 STORE_FAST                   out
+0210 LOAD_GLOBAL                  NULL + range
+0212 CACHE                        
+0214 CACHE                        
+0216 CACHE                        
+0218 CACHE                        
+0220 CACHE                        
+0222 LOAD_CONST                   0
+0224 LOAD_GLOBAL                  NULL + len
+0226 CACHE                        
+0228 CACHE                        
+0230 CACHE                        
+0232 CACHE                        
+0234 CACHE                        
+0236 LOAD_FAST                    pt
+0238 PRECALL                      
+0240 CACHE                        
+0242 CALL                         
+0244 CACHE                        
+0246 CACHE                        
+0248 CACHE                        
+0250 CACHE                        
+0252 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0254 CACHE                        
+0256 CACHE                        
+0258 CACHE                        
+0260 CACHE                        
+0262 CACHE                        
+0264 PRECALL                      
+0266 CACHE                        
+0268 CALL                         
+0270 CACHE                        
+0272 CACHE                        
+0274 CACHE                        
+0276 CACHE                        
+0278 GET_ITER                     
+0280 FOR_ITER                     to 356
+0282 STORE_FAST                   off
+0284 LOAD_FAST                    out
+0286 LOAD_GLOBAL                  NULL + f2
+0288 CACHE                        
+0290 CACHE                        
+0292 CACHE                        
+0294 CACHE                        
+0296 CACHE                        
+0298 LOAD_FAST                    pt
+0300 LOAD_FAST                    off
+0302 LOAD_FAST                    off
+0304 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0306 CACHE                        
+0308 CACHE                        
+0310 CACHE                        
+0312 CACHE                        
+0314 CACHE                        
+0316 BINARY_OP                    +
+0318 CACHE                        
+0320 BUILD_SLICE                  
+0322 BINARY_SUBSCR                
+0324 CACHE                        
+0326 CACHE                        
+0328 CACHE                        
+0330 CACHE                        
+0332 LOAD_FAST                    key
+0334 PRECALL                      
+0336 CACHE                        
+0338 CALL                         
+0340 CACHE                        
+0342 CACHE                        
+0344 CACHE                        
+0346 CACHE                        
+0348 BINARY_OP                    +=
+0350 CACHE                        
+0352 STORE_FAST                   out
+0354 JUMP_BACKWARD                to 280
+0356 LOAD_GLOBAL                  NULL + bytes
+0358 CACHE                        
+0360 CACHE                        
+0362 CACHE                        
+0364 CACHE                        
+0366 CACHE                        
+0368 LOAD_FAST                    out
+0370 PRECALL                      
+0372 CACHE                        
+0374 CALL                         
+0376 CACHE                        
+0378 CACHE                        
+0380 CACHE                        
+0382 CACHE                        
+0384 RETURN_VALUE                 

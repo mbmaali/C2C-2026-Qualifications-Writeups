@@ -1,0 +1,1560 @@
+name=f2
+argcount=2 posonly=0 kwonly=0 nlocals=15 stack=12 flags=3
+filename='' name='f2' qualname='f2' firstlineno=100
+consts= (None, 0, 8, 3, 1, 7, 255, 251, 256, 58, 13370, 10, 1337, 254, 226, 46, 16, 120, 153, 241, 88)
+names= ('len', 'x1II11I1I11II11111IIIIII1', 'x11III11II1111I1111I11I1I', 'range', 'x1I1II111IIIII111I1I11I11', 'c2cext', 'xO0OO0O0O00OOO0OOO0OO000O', 'x0O0OO000O00OO000OO0000OO', 'x1III1III1I1II1I11II11111', 'xO0OOO00OOOOOO00OOO00OO00', 'xOO0O0O0O0OOOO000O0O0O0O0', 'xOO00000O0O0O0OO0OO000O00', 'x0000OOO0OOO0OOO0OOOO00O0', 'x0OO000OOO0OOOO0O00O0OOO0', 'xO0O00OOOOO0O0OOO00OOO000', 'xOOO00O00O0OO0OO000OOOO0O', 'xII1I11II11II1I1II11I1I1I', 'bytes')
+varnames= ('xII1IIII1I111II11III111II', 'xI11II11II11I11IIII11II1I', 'out', 'i', 'k0', 'k1', 'k2', 'k3', 'xzZZZZZZzzZZZzZzzZzzzzzzz', 'xzZZzZzZzzZzZzzzzZzzzZZzz', 'xzZZZZzzZzZZZZZzZzZzZzZZZ', 'xzzZzzZzZzzzzzZZzZZzzZzZz', 'x', 'y', 'j')
+freevars= ()
+cellvars= ()
+
+INSTRUCTIONS
+0000 RESUME                       
+0002 LOAD_GLOBAL                  NULL + len
+0004 CACHE                        
+0006 CACHE                        
+0008 CACHE                        
+0010 CACHE                        
+0012 CACHE                        
+0014 LOAD_FAST                    xII1IIII1I111II11III111II
+0016 PRECALL                      
+0018 CACHE                        
+0020 CALL                         
+0022 CACHE                        
+0024 CACHE                        
+0026 CACHE                        
+0028 CACHE                        
+0030 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0032 CACHE                        
+0034 CACHE                        
+0036 CACHE                        
+0038 CACHE                        
+0040 CACHE                        
+0042 COMPARE_OP                   ==
+0044 CACHE                        
+0046 CACHE                        
+0048 POP_JUMP_FORWARD_IF_TRUE     to 54
+0050 LOAD_ASSERTION_ERROR         
+0052 RAISE_VARARGS                exception instance
+0054 LOAD_GLOBAL                  NULL + len
+0056 CACHE                        
+0058 CACHE                        
+0060 CACHE                        
+0062 CACHE                        
+0064 CACHE                        
+0066 LOAD_FAST                    xI11II11II11I11IIII11II1I
+0068 PRECALL                      
+0070 CACHE                        
+0072 CALL                         
+0074 CACHE                        
+0076 CACHE                        
+0078 CACHE                        
+0080 CACHE                        
+0082 LOAD_GLOBAL                  x11III11II1111I1111I11I1I
+0084 CACHE                        
+0086 CACHE                        
+0088 CACHE                        
+0090 CACHE                        
+0092 CACHE                        
+0094 COMPARE_OP                   ==
+0096 CACHE                        
+0098 CACHE                        
+0100 POP_JUMP_FORWARD_IF_TRUE     to 106
+0102 LOAD_ASSERTION_ERROR         
+0104 RAISE_VARARGS                exception instance
+0106 LOAD_CONST                   0
+0108 BUILD_LIST                   
+0110 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0112 CACHE                        
+0114 CACHE                        
+0116 CACHE                        
+0118 CACHE                        
+0120 CACHE                        
+0122 BINARY_OP                    *
+0124 CACHE                        
+0126 STORE_FAST                   out
+0128 LOAD_GLOBAL                  NULL + range
+0130 CACHE                        
+0132 CACHE                        
+0134 CACHE                        
+0136 CACHE                        
+0138 CACHE                        
+0140 LOAD_GLOBAL                  x1II11I1I11II11111IIIIII1
+0142 CACHE                        
+0144 CACHE                        
+0146 CACHE                        
+0148 CACHE                        
+0150 CACHE                        
+0152 PRECALL                      
+0154 CACHE                        
+0156 CALL                         
+0158 CACHE                        
+0160 CACHE                        
+0162 CACHE                        
+0164 CACHE                        
+0166 GET_ITER                     
+0168 EXTENDED_ARG                 1280
+0170 FOR_ITER                     to 3070
+0172 STORE_FAST                   i
+0174 LOAD_FAST                    xI11II11II11I11IIII11II1I
+0176 LOAD_FAST                    i
+0178 BINARY_SUBSCR                
+0180 CACHE                        
+0182 CACHE                        
+0184 CACHE                        
+0186 CACHE                        
+0188 STORE_FAST                   k0
+0190 LOAD_FAST                    xI11II11II11I11IIII11II1I
+0192 LOAD_CONST                   8
+0194 LOAD_FAST                    i
+0196 LOAD_CONST                   3
+0198 BINARY_OP                    &
+0200 CACHE                        
+0202 BINARY_OP                    +
+0204 CACHE                        
+0206 BINARY_SUBSCR                
+0208 CACHE                        
+0210 CACHE                        
+0212 CACHE                        
+0214 CACHE                        
+0216 STORE_FAST                   k1
+0218 LOAD_FAST                    xI11II11II11I11IIII11II1I
+0220 LOAD_FAST                    i
+0222 LOAD_CONST                   1
+0224 BINARY_OP                    +
+0226 CACHE                        
+0228 LOAD_CONST                   7
+0230 BINARY_OP                    &
+0232 CACHE                        
+0234 BINARY_SUBSCR                
+0236 CACHE                        
+0238 CACHE                        
+0240 CACHE                        
+0242 CACHE                        
+0244 STORE_FAST                   k2
+0246 LOAD_FAST                    xI11II11II11I11IIII11II1I
+0248 LOAD_CONST                   8
+0250 LOAD_FAST                    i
+0252 LOAD_CONST                   1
+0254 BINARY_OP                    +
+0256 CACHE                        
+0258 LOAD_CONST                   3
+0260 BINARY_OP                    &
+0262 CACHE                        
+0264 BINARY_OP                    +
+0266 CACHE                        
+0268 BINARY_SUBSCR                
+0270 CACHE                        
+0272 CACHE                        
+0274 CACHE                        
+0276 CACHE                        
+0278 STORE_FAST                   k3
+0280 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+0282 CACHE                        
+0284 CACHE                        
+0286 CACHE                        
+0288 CACHE                        
+0290 CACHE                        
+0292 LOAD_GLOBAL                  NULL + c2cext
+0294 CACHE                        
+0296 CACHE                        
+0298 CACHE                        
+0300 CACHE                        
+0302 CACHE                        
+0304 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+0306 CACHE                        
+0308 CACHE                        
+0310 CACHE                        
+0312 CACHE                        
+0314 LOAD_GLOBAL                  NULL + c2cext
+0316 CACHE                        
+0318 CACHE                        
+0320 CACHE                        
+0322 CACHE                        
+0324 CACHE                        
+0326 LOAD_ATTR                    x0O0OO000O00OO000OO0000OO
+0328 CACHE                        
+0330 CACHE                        
+0332 CACHE                        
+0334 CACHE                        
+0336 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0338 CACHE                        
+0340 CACHE                        
+0342 CACHE                        
+0344 CACHE                        
+0346 CACHE                        
+0348 LOAD_FAST                    k0
+0350 PRECALL                      
+0352 CACHE                        
+0354 CALL                         
+0356 CACHE                        
+0358 CACHE                        
+0360 CACHE                        
+0362 CACHE                        
+0364 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0366 CACHE                        
+0368 CACHE                        
+0370 CACHE                        
+0372 CACHE                        
+0374 CACHE                        
+0376 LOAD_CONST                   3
+0378 PRECALL                      
+0380 CACHE                        
+0382 CALL                         
+0384 CACHE                        
+0386 CACHE                        
+0388 CACHE                        
+0390 CACHE                        
+0392 PRECALL                      
+0394 CACHE                        
+0396 CALL                         
+0398 CACHE                        
+0400 CACHE                        
+0402 CACHE                        
+0404 CACHE                        
+0406 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0408 CACHE                        
+0410 CACHE                        
+0412 CACHE                        
+0414 CACHE                        
+0416 CACHE                        
+0418 LOAD_CONST                   255
+0420 PRECALL                      
+0422 CACHE                        
+0424 CALL                         
+0426 CACHE                        
+0428 CACHE                        
+0430 CACHE                        
+0432 CACHE                        
+0434 PRECALL                      
+0436 CACHE                        
+0438 CALL                         
+0440 CACHE                        
+0442 CACHE                        
+0444 CACHE                        
+0446 CACHE                        
+0448 PRECALL                      
+0450 CACHE                        
+0452 CALL                         
+0454 CACHE                        
+0456 CACHE                        
+0458 CACHE                        
+0460 CACHE                        
+0462 STORE_FAST                   xzZZZZZZzzZZZzZzzZzzzzzzz
+0464 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+0466 CACHE                        
+0468 CACHE                        
+0470 CACHE                        
+0472 CACHE                        
+0474 CACHE                        
+0476 LOAD_GLOBAL                  NULL + c2cext
+0478 CACHE                        
+0480 CACHE                        
+0482 CACHE                        
+0484 CACHE                        
+0486 CACHE                        
+0488 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+0490 CACHE                        
+0492 CACHE                        
+0494 CACHE                        
+0496 CACHE                        
+0498 LOAD_GLOBAL                  NULL + c2cext
+0500 CACHE                        
+0502 CACHE                        
+0504 CACHE                        
+0506 CACHE                        
+0508 CACHE                        
+0510 LOAD_ATTR                    xO0OOO00OOOOOO00OOO00OO00
+0512 CACHE                        
+0514 CACHE                        
+0516 CACHE                        
+0518 CACHE                        
+0520 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0522 CACHE                        
+0524 CACHE                        
+0526 CACHE                        
+0528 CACHE                        
+0530 CACHE                        
+0532 LOAD_FAST                    k1
+0534 PRECALL                      
+0536 CACHE                        
+0538 CALL                         
+0540 CACHE                        
+0542 CACHE                        
+0544 CACHE                        
+0546 CACHE                        
+0548 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0550 CACHE                        
+0552 CACHE                        
+0554 CACHE                        
+0556 CACHE                        
+0558 CACHE                        
+0560 LOAD_CONST                   251
+0562 PRECALL                      
+0564 CACHE                        
+0566 CALL                         
+0568 CACHE                        
+0570 CACHE                        
+0572 CACHE                        
+0574 CACHE                        
+0576 PRECALL                      
+0578 CACHE                        
+0580 CALL                         
+0582 CACHE                        
+0584 CACHE                        
+0586 CACHE                        
+0588 CACHE                        
+0590 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0592 CACHE                        
+0594 CACHE                        
+0596 CACHE                        
+0598 CACHE                        
+0600 CACHE                        
+0602 LOAD_CONST                   255
+0604 PRECALL                      
+0606 CACHE                        
+0608 CALL                         
+0610 CACHE                        
+0612 CACHE                        
+0614 CACHE                        
+0616 CACHE                        
+0618 PRECALL                      
+0620 CACHE                        
+0622 CALL                         
+0624 CACHE                        
+0626 CACHE                        
+0628 CACHE                        
+0630 CACHE                        
+0632 PRECALL                      
+0634 CACHE                        
+0636 CALL                         
+0638 CACHE                        
+0640 CACHE                        
+0642 CACHE                        
+0644 CACHE                        
+0646 STORE_FAST                   xzZZzZzZzzZzZzzzzZzzzZZzz
+0648 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+0650 CACHE                        
+0652 CACHE                        
+0654 CACHE                        
+0656 CACHE                        
+0658 CACHE                        
+0660 LOAD_GLOBAL                  NULL + c2cext
+0662 CACHE                        
+0664 CACHE                        
+0666 CACHE                        
+0668 CACHE                        
+0670 CACHE                        
+0672 LOAD_ATTR                    xOO0O0O0O0OOOO000O0O0O0O0
+0674 CACHE                        
+0676 CACHE                        
+0678 CACHE                        
+0680 CACHE                        
+0682 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0684 CACHE                        
+0686 CACHE                        
+0688 CACHE                        
+0690 CACHE                        
+0692 CACHE                        
+0694 LOAD_FAST                    k2
+0696 PRECALL                      
+0698 CACHE                        
+0700 CALL                         
+0702 CACHE                        
+0704 CACHE                        
+0706 CACHE                        
+0708 CACHE                        
+0710 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0712 CACHE                        
+0714 CACHE                        
+0716 CACHE                        
+0718 CACHE                        
+0720 CACHE                        
+0722 LOAD_CONST                   3
+0724 PRECALL                      
+0726 CACHE                        
+0728 CALL                         
+0730 CACHE                        
+0732 CACHE                        
+0734 CACHE                        
+0736 CACHE                        
+0738 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0740 CACHE                        
+0742 CACHE                        
+0744 CACHE                        
+0746 CACHE                        
+0748 CACHE                        
+0750 LOAD_CONST                   256
+0752 PRECALL                      
+0754 CACHE                        
+0756 CALL                         
+0758 CACHE                        
+0760 CACHE                        
+0762 CACHE                        
+0764 CACHE                        
+0766 PRECALL                      
+0768 CACHE                        
+0770 CALL                         
+0772 CACHE                        
+0774 CACHE                        
+0776 CACHE                        
+0778 CACHE                        
+0780 PRECALL                      
+0782 CACHE                        
+0784 CALL                         
+0786 CACHE                        
+0788 CACHE                        
+0790 CACHE                        
+0792 CACHE                        
+0794 STORE_FAST                   xzZZZZzzZzZZZZZzZzZzZzZZZ
+0796 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+0798 CACHE                        
+0800 CACHE                        
+0802 CACHE                        
+0804 CACHE                        
+0806 CACHE                        
+0808 LOAD_GLOBAL                  NULL + c2cext
+0810 CACHE                        
+0812 CACHE                        
+0814 CACHE                        
+0816 CACHE                        
+0818 CACHE                        
+0820 LOAD_ATTR                    xOO00000O0O0O0OO0OO000O00
+0822 CACHE                        
+0824 CACHE                        
+0826 CACHE                        
+0828 CACHE                        
+0830 LOAD_GLOBAL                  NULL + c2cext
+0832 CACHE                        
+0834 CACHE                        
+0836 CACHE                        
+0838 CACHE                        
+0840 CACHE                        
+0842 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+0844 CACHE                        
+0846 CACHE                        
+0848 CACHE                        
+0850 CACHE                        
+0852 LOAD_GLOBAL                  NULL + c2cext
+0854 CACHE                        
+0856 CACHE                        
+0858 CACHE                        
+0860 CACHE                        
+0862 CACHE                        
+0864 LOAD_ATTR                    x0000OOO0OOO0OOO0OOOO00O0
+0866 CACHE                        
+0868 CACHE                        
+0870 CACHE                        
+0872 CACHE                        
+0874 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0876 CACHE                        
+0878 CACHE                        
+0880 CACHE                        
+0882 CACHE                        
+0884 CACHE                        
+0886 LOAD_FAST                    k3
+0888 PRECALL                      
+0890 CACHE                        
+0892 CALL                         
+0894 CACHE                        
+0896 CACHE                        
+0898 CACHE                        
+0900 CACHE                        
+0902 PRECALL                      
+0904 CACHE                        
+0906 CALL                         
+0908 CACHE                        
+0910 CACHE                        
+0912 CACHE                        
+0914 CACHE                        
+0916 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0918 CACHE                        
+0920 CACHE                        
+0922 CACHE                        
+0924 CACHE                        
+0926 CACHE                        
+0928 LOAD_CONST                   255
+0930 PRECALL                      
+0932 CACHE                        
+0934 CALL                         
+0936 CACHE                        
+0938 CACHE                        
+0940 CACHE                        
+0942 CACHE                        
+0944 PRECALL                      
+0946 CACHE                        
+0948 CALL                         
+0950 CACHE                        
+0952 CACHE                        
+0954 CACHE                        
+0956 CACHE                        
+0958 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+0960 CACHE                        
+0962 CACHE                        
+0964 CACHE                        
+0966 CACHE                        
+0968 CACHE                        
+0970 LOAD_CONST                   1
+0972 PRECALL                      
+0974 CACHE                        
+0976 CALL                         
+0978 CACHE                        
+0980 CACHE                        
+0982 CACHE                        
+0984 CACHE                        
+0986 PRECALL                      
+0988 CACHE                        
+0990 CALL                         
+0992 CACHE                        
+0994 CACHE                        
+0996 CACHE                        
+0998 CACHE                        
+1000 PRECALL                      
+1002 CACHE                        
+1004 CALL                         
+1006 CACHE                        
+1008 CACHE                        
+1010 CACHE                        
+1012 CACHE                        
+1014 STORE_FAST                   xzzZzzZzZzzzzzZZzZZzzZzZz
+1016 LOAD_FAST                    xII1IIII1I111II11III111II
+1018 LOAD_FAST                    i
+1020 BINARY_SUBSCR                
+1022 CACHE                        
+1024 CACHE                        
+1026 CACHE                        
+1028 CACHE                        
+1030 STORE_FAST                   x
+1032 LOAD_FAST                    k0
+1034 LOAD_FAST                    x
+1036 BINARY_OP                    |
+1038 CACHE                        
+1040 LOAD_FAST                    k0
+1042 LOAD_FAST                    x
+1044 BINARY_OP                    &
+1046 CACHE                        
+1048 BINARY_OP                    |
+1050 CACHE                        
+1052 LOAD_CONST                   58
+1054 LOAD_FAST                    x
+1056 LOAD_FAST                    x
+1058 BINARY_OP                    ^
+1060 CACHE                        
+1062 LOAD_FAST                    x
+1064 BINARY_OP                    &
+1066 CACHE                        
+1068 LOAD_FAST                    x
+1070 LOAD_FAST                    x
+1072 BINARY_OP                    ^
+1074 CACHE                        
+1076 BINARY_OP                    &
+1078 CACHE                        
+1080 LOAD_FAST                    x
+1082 LOAD_FAST                    k0
+1084 BINARY_OP                    ^
+1086 CACHE                        
+1088 BINARY_OP                    &
+1090 CACHE                        
+1092 BINARY_OP                    *
+1094 CACHE                        
+1096 BINARY_OP                    +
+1098 CACHE                        
+1100 LOAD_CONST                   255
+1102 LOAD_FAST                    k0
+1104 LOAD_FAST                    x
+1106 LOAD_FAST                    x
+1108 BINARY_OP                    |
+1110 CACHE                        
+1112 BINARY_OP                    ^
+1114 CACHE                        
+1116 LOAD_FAST                    x
+1118 LOAD_FAST                    x
+1120 BINARY_OP                    |
+1122 CACHE                        
+1124 LOAD_FAST                    k0
+1126 BINARY_OP                    |
+1128 CACHE                        
+1130 BINARY_OP                    ^
+1132 CACHE                        
+1134 BINARY_OP                    *
+1136 CACHE                        
+1138 BINARY_OP                    +
+1140 CACHE                        
+1142 STORE_FAST                   x
+1144 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+1146 CACHE                        
+1148 CACHE                        
+1150 CACHE                        
+1152 CACHE                        
+1154 CACHE                        
+1156 LOAD_GLOBAL                  NULL + c2cext
+1158 CACHE                        
+1160 CACHE                        
+1162 CACHE                        
+1164 CACHE                        
+1166 CACHE                        
+1168 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+1170 CACHE                        
+1172 CACHE                        
+1174 CACHE                        
+1176 CACHE                        
+1178 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1180 CACHE                        
+1182 CACHE                        
+1184 CACHE                        
+1186 CACHE                        
+1188 CACHE                        
+1190 LOAD_FAST                    x
+1192 PRECALL                      
+1194 CACHE                        
+1196 CALL                         
+1198 CACHE                        
+1200 CACHE                        
+1202 CACHE                        
+1204 CACHE                        
+1206 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1208 CACHE                        
+1210 CACHE                        
+1212 CACHE                        
+1214 CACHE                        
+1216 CACHE                        
+1218 LOAD_CONST                   255
+1220 PRECALL                      
+1222 CACHE                        
+1224 CALL                         
+1226 CACHE                        
+1228 CACHE                        
+1230 CACHE                        
+1232 CACHE                        
+1234 PRECALL                      
+1236 CACHE                        
+1238 CALL                         
+1240 CACHE                        
+1242 CACHE                        
+1244 CACHE                        
+1246 CACHE                        
+1248 PRECALL                      
+1250 CACHE                        
+1252 CALL                         
+1254 CACHE                        
+1256 CACHE                        
+1258 CACHE                        
+1260 CACHE                        
+1262 STORE_FAST                   x
+1264 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+1266 CACHE                        
+1268 CACHE                        
+1270 CACHE                        
+1272 CACHE                        
+1274 CACHE                        
+1276 LOAD_GLOBAL                  NULL + c2cext
+1278 CACHE                        
+1280 CACHE                        
+1282 CACHE                        
+1284 CACHE                        
+1286 CACHE                        
+1288 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+1290 CACHE                        
+1292 CACHE                        
+1294 CACHE                        
+1296 CACHE                        
+1298 LOAD_GLOBAL                  NULL + c2cext
+1300 CACHE                        
+1302 CACHE                        
+1304 CACHE                        
+1306 CACHE                        
+1308 CACHE                        
+1310 LOAD_ATTR                    xOO00000O0O0O0OO0OO000O00
+1312 CACHE                        
+1314 CACHE                        
+1316 CACHE                        
+1318 CACHE                        
+1320 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1322 CACHE                        
+1324 CACHE                        
+1326 CACHE                        
+1328 CACHE                        
+1330 CACHE                        
+1332 LOAD_FAST                    x
+1334 PRECALL                      
+1336 CACHE                        
+1338 CALL                         
+1340 CACHE                        
+1342 CACHE                        
+1344 CACHE                        
+1346 CACHE                        
+1348 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1350 CACHE                        
+1352 CACHE                        
+1354 CACHE                        
+1356 CACHE                        
+1358 CACHE                        
+1360 LOAD_FAST                    k1
+1362 PRECALL                      
+1364 CACHE                        
+1366 CALL                         
+1368 CACHE                        
+1370 CACHE                        
+1372 CACHE                        
+1374 CACHE                        
+1376 PRECALL                      
+1378 CACHE                        
+1380 CALL                         
+1382 CACHE                        
+1384 CACHE                        
+1386 CACHE                        
+1388 CACHE                        
+1390 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1392 CACHE                        
+1394 CACHE                        
+1396 CACHE                        
+1398 CACHE                        
+1400 CACHE                        
+1402 LOAD_CONST                   255
+1404 PRECALL                      
+1406 CACHE                        
+1408 CALL                         
+1410 CACHE                        
+1412 CACHE                        
+1414 CACHE                        
+1416 CACHE                        
+1418 PRECALL                      
+1420 CACHE                        
+1422 CALL                         
+1424 CACHE                        
+1426 CACHE                        
+1428 CACHE                        
+1430 CACHE                        
+1432 PRECALL                      
+1434 CACHE                        
+1436 CALL                         
+1438 CACHE                        
+1440 CACHE                        
+1442 CACHE                        
+1444 CACHE                        
+1446 STORE_FAST                   x
+1448 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+1450 CACHE                        
+1452 CACHE                        
+1454 CACHE                        
+1456 CACHE                        
+1458 CACHE                        
+1460 LOAD_GLOBAL                  NULL + c2cext
+1462 CACHE                        
+1464 CACHE                        
+1466 CACHE                        
+1468 CACHE                        
+1470 CACHE                        
+1472 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+1474 CACHE                        
+1476 CACHE                        
+1478 CACHE                        
+1480 CACHE                        
+1482 LOAD_GLOBAL                  NULL + c2cext
+1484 CACHE                        
+1486 CACHE                        
+1488 CACHE                        
+1490 CACHE                        
+1492 CACHE                        
+1494 LOAD_ATTR                    x0OO000OOO0OOOO0O00O0OOO0
+1496 CACHE                        
+1498 CACHE                        
+1500 CACHE                        
+1502 CACHE                        
+1504 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1506 CACHE                        
+1508 CACHE                        
+1510 CACHE                        
+1512 CACHE                        
+1514 CACHE                        
+1516 LOAD_FAST                    x
+1518 PRECALL                      
+1520 CACHE                        
+1522 CALL                         
+1524 CACHE                        
+1526 CACHE                        
+1528 CACHE                        
+1530 CACHE                        
+1532 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1534 CACHE                        
+1536 CACHE                        
+1538 CACHE                        
+1540 CACHE                        
+1542 CACHE                        
+1544 LOAD_FAST                    k2
+1546 LOAD_CONST                   1
+1548 BINARY_OP                    |
+1550 CACHE                        
+1552 PRECALL                      
+1554 CACHE                        
+1556 CALL                         
+1558 CACHE                        
+1560 CACHE                        
+1562 CACHE                        
+1564 CACHE                        
+1566 PRECALL                      
+1568 CACHE                        
+1570 CALL                         
+1572 CACHE                        
+1574 CACHE                        
+1576 CACHE                        
+1578 CACHE                        
+1580 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1582 CACHE                        
+1584 CACHE                        
+1586 CACHE                        
+1588 CACHE                        
+1590 CACHE                        
+1592 LOAD_CONST                   255
+1594 PRECALL                      
+1596 CACHE                        
+1598 CALL                         
+1600 CACHE                        
+1602 CACHE                        
+1604 CACHE                        
+1606 CACHE                        
+1608 PRECALL                      
+1610 CACHE                        
+1612 CALL                         
+1614 CACHE                        
+1616 CACHE                        
+1618 CACHE                        
+1620 CACHE                        
+1622 PRECALL                      
+1624 CACHE                        
+1626 CALL                         
+1628 CACHE                        
+1630 CACHE                        
+1632 CACHE                        
+1634 CACHE                        
+1636 STORE_FAST                   x
+1638 LOAD_CONST                   13370
+1640 STORE_FAST                   y
+1642 LOAD_GLOBAL                  NULL + range
+1644 CACHE                        
+1646 CACHE                        
+1648 CACHE                        
+1650 CACHE                        
+1652 CACHE                        
+1654 LOAD_CONST                   10
+1656 PRECALL                      
+1658 CACHE                        
+1660 CALL                         
+1662 CACHE                        
+1664 CACHE                        
+1666 CACHE                        
+1668 CACHE                        
+1670 GET_ITER                     
+1672 FOR_ITER                     to 1798
+1674 STORE_FAST                   j
+1676 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+1678 CACHE                        
+1680 CACHE                        
+1682 CACHE                        
+1684 CACHE                        
+1686 CACHE                        
+1688 LOAD_GLOBAL                  NULL + c2cext
+1690 CACHE                        
+1692 CACHE                        
+1694 CACHE                        
+1696 CACHE                        
+1698 CACHE                        
+1700 LOAD_ATTR                    xO0O00OOOOO0O0OOO00OOO000
+1702 CACHE                        
+1704 CACHE                        
+1706 CACHE                        
+1708 CACHE                        
+1710 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1712 CACHE                        
+1714 CACHE                        
+1716 CACHE                        
+1718 CACHE                        
+1720 CACHE                        
+1722 LOAD_FAST                    y
+1724 PRECALL                      
+1726 CACHE                        
+1728 CALL                         
+1730 CACHE                        
+1732 CACHE                        
+1734 CACHE                        
+1736 CACHE                        
+1738 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1740 CACHE                        
+1742 CACHE                        
+1744 CACHE                        
+1746 CACHE                        
+1748 CACHE                        
+1750 LOAD_CONST                   1337
+1752 PRECALL                      
+1754 CACHE                        
+1756 CALL                         
+1758 CACHE                        
+1760 CACHE                        
+1762 CACHE                        
+1764 CACHE                        
+1766 PRECALL                      
+1768 CACHE                        
+1770 CALL                         
+1772 CACHE                        
+1774 CACHE                        
+1776 CACHE                        
+1778 CACHE                        
+1780 PRECALL                      
+1782 CACHE                        
+1784 CALL                         
+1786 CACHE                        
+1788 CACHE                        
+1790 CACHE                        
+1792 CACHE                        
+1794 STORE_FAST                   y
+1796 JUMP_BACKWARD                to 1672
+1798 LOAD_FAST                    k3
+1800 UNARY_INVERT                 
+1802 LOAD_FAST                    k3
+1804 UNARY_INVERT                 
+1806 BINARY_OP                    |
+1808 CACHE                        
+1810 LOAD_FAST                    x
+1812 BINARY_OP                    |
+1814 CACHE                        
+1816 LOAD_FAST                    x
+1818 BINARY_OP                    +
+1820 CACHE                        
+1822 LOAD_CONST                   254
+1824 LOAD_FAST                    x
+1826 LOAD_FAST                    x
+1828 LOAD_FAST                    k3
+1830 BINARY_OP                    ^
+1832 CACHE                        
+1834 BINARY_OP                    |
+1836 CACHE                        
+1838 LOAD_FAST                    k3
+1840 UNARY_INVERT                 
+1842 BINARY_OP                    |
+1844 CACHE                        
+1846 BINARY_OP                    *
+1848 CACHE                        
+1850 BINARY_OP                    +
+1852 CACHE                        
+1854 LOAD_FAST                    x
+1856 LOAD_FAST                    k3
+1858 BINARY_OP                    &
+1860 CACHE                        
+1862 UNARY_INVERT                 
+1864 LOAD_FAST                    k3
+1866 LOAD_FAST                    k3
+1868 BINARY_OP                    ^
+1870 CACHE                        
+1872 LOAD_FAST                    x
+1874 UNARY_INVERT                 
+1876 BINARY_OP                    &
+1878 CACHE                        
+1880 BINARY_OP                    |
+1882 CACHE                        
+1884 BINARY_OP                    +
+1886 CACHE                        
+1888 LOAD_FAST                    y
+1890 BINARY_OP                    +
+1892 CACHE                        
+1894 STORE_FAST                   x
+1896 LOAD_FAST                    x
+1898 LOAD_CONST                   255
+1900 BINARY_OP                    &=
+1902 CACHE                        
+1904 STORE_FAST                   x
+1906 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+1908 CACHE                        
+1910 CACHE                        
+1912 CACHE                        
+1914 CACHE                        
+1916 CACHE                        
+1918 LOAD_GLOBAL                  NULL + c2cext
+1920 CACHE                        
+1922 CACHE                        
+1924 CACHE                        
+1926 CACHE                        
+1928 CACHE                        
+1930 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+1932 CACHE                        
+1934 CACHE                        
+1936 CACHE                        
+1938 CACHE                        
+1940 LOAD_GLOBAL                  NULL + c2cext
+1942 CACHE                        
+1944 CACHE                        
+1946 CACHE                        
+1948 CACHE                        
+1950 CACHE                        
+1952 LOAD_ATTR                    xOO00000O0O0O0OO0OO000O00
+1954 CACHE                        
+1956 CACHE                        
+1958 CACHE                        
+1960 CACHE                        
+1962 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1964 CACHE                        
+1966 CACHE                        
+1968 CACHE                        
+1970 CACHE                        
+1972 CACHE                        
+1974 LOAD_FAST                    x
+1976 PRECALL                      
+1978 CACHE                        
+1980 CALL                         
+1982 CACHE                        
+1984 CACHE                        
+1986 CACHE                        
+1988 CACHE                        
+1990 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+1992 CACHE                        
+1994 CACHE                        
+1996 CACHE                        
+1998 CACHE                        
+2000 CACHE                        
+2002 LOAD_FAST                    xzZZZZZZzzZZZzZzzZzzzzzzz
+2004 PRECALL                      
+2006 CACHE                        
+2008 CALL                         
+2010 CACHE                        
+2012 CACHE                        
+2014 CACHE                        
+2016 CACHE                        
+2018 PRECALL                      
+2020 CACHE                        
+2022 CALL                         
+2024 CACHE                        
+2026 CACHE                        
+2028 CACHE                        
+2030 CACHE                        
+2032 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2034 CACHE                        
+2036 CACHE                        
+2038 CACHE                        
+2040 CACHE                        
+2042 CACHE                        
+2044 LOAD_CONST                   255
+2046 PRECALL                      
+2048 CACHE                        
+2050 CALL                         
+2052 CACHE                        
+2054 CACHE                        
+2056 CACHE                        
+2058 CACHE                        
+2060 PRECALL                      
+2062 CACHE                        
+2064 CALL                         
+2066 CACHE                        
+2068 CACHE                        
+2070 CACHE                        
+2072 CACHE                        
+2074 PRECALL                      
+2076 CACHE                        
+2078 CALL                         
+2080 CACHE                        
+2082 CACHE                        
+2084 CACHE                        
+2086 CACHE                        
+2088 STORE_FAST                   x
+2090 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+2092 CACHE                        
+2094 CACHE                        
+2096 CACHE                        
+2098 CACHE                        
+2100 CACHE                        
+2102 LOAD_GLOBAL                  NULL + c2cext
+2104 CACHE                        
+2106 CACHE                        
+2108 CACHE                        
+2110 CACHE                        
+2112 CACHE                        
+2114 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+2116 CACHE                        
+2118 CACHE                        
+2120 CACHE                        
+2122 CACHE                        
+2124 LOAD_GLOBAL                  NULL + c2cext
+2126 CACHE                        
+2128 CACHE                        
+2130 CACHE                        
+2132 CACHE                        
+2134 CACHE                        
+2136 LOAD_ATTR                    xOOO00O00O0OO0OO000OOOO0O
+2138 CACHE                        
+2140 CACHE                        
+2142 CACHE                        
+2144 CACHE                        
+2146 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2148 CACHE                        
+2150 CACHE                        
+2152 CACHE                        
+2154 CACHE                        
+2156 CACHE                        
+2158 LOAD_FAST                    x
+2160 PRECALL                      
+2162 CACHE                        
+2164 CALL                         
+2166 CACHE                        
+2168 CACHE                        
+2170 CACHE                        
+2172 CACHE                        
+2174 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2176 CACHE                        
+2178 CACHE                        
+2180 CACHE                        
+2182 CACHE                        
+2184 CACHE                        
+2186 LOAD_FAST                    xzZZzZzZzzZzZzzzzZzzzZZzz
+2188 PRECALL                      
+2190 CACHE                        
+2192 CALL                         
+2194 CACHE                        
+2196 CACHE                        
+2198 CACHE                        
+2200 CACHE                        
+2202 PRECALL                      
+2204 CACHE                        
+2206 CALL                         
+2208 CACHE                        
+2210 CACHE                        
+2212 CACHE                        
+2214 CACHE                        
+2216 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2218 CACHE                        
+2220 CACHE                        
+2222 CACHE                        
+2224 CACHE                        
+2226 CACHE                        
+2228 LOAD_CONST                   255
+2230 PRECALL                      
+2232 CACHE                        
+2234 CALL                         
+2236 CACHE                        
+2238 CACHE                        
+2240 CACHE                        
+2242 CACHE                        
+2244 PRECALL                      
+2246 CACHE                        
+2248 CALL                         
+2250 CACHE                        
+2252 CACHE                        
+2254 CACHE                        
+2256 CACHE                        
+2258 PRECALL                      
+2260 CACHE                        
+2262 CALL                         
+2264 CACHE                        
+2266 CACHE                        
+2268 CACHE                        
+2270 CACHE                        
+2272 STORE_FAST                   x
+2274 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+2276 CACHE                        
+2278 CACHE                        
+2280 CACHE                        
+2282 CACHE                        
+2284 CACHE                        
+2286 LOAD_GLOBAL                  NULL + c2cext
+2288 CACHE                        
+2290 CACHE                        
+2292 CACHE                        
+2294 CACHE                        
+2296 CACHE                        
+2298 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+2300 CACHE                        
+2302 CACHE                        
+2304 CACHE                        
+2306 CACHE                        
+2308 LOAD_GLOBAL                  NULL + c2cext
+2310 CACHE                        
+2312 CACHE                        
+2314 CACHE                        
+2316 CACHE                        
+2318 CACHE                        
+2320 LOAD_ATTR                    xOO00000O0O0O0OO0OO000O00
+2322 CACHE                        
+2324 CACHE                        
+2326 CACHE                        
+2328 CACHE                        
+2330 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2332 CACHE                        
+2334 CACHE                        
+2336 CACHE                        
+2338 CACHE                        
+2340 CACHE                        
+2342 LOAD_FAST                    x
+2344 PRECALL                      
+2346 CACHE                        
+2348 CALL                         
+2350 CACHE                        
+2352 CACHE                        
+2354 CACHE                        
+2356 CACHE                        
+2358 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2360 CACHE                        
+2362 CACHE                        
+2364 CACHE                        
+2366 CACHE                        
+2368 CACHE                        
+2370 LOAD_FAST                    xzZZZZzzZzZZZZZzZzZzZzZZZ
+2372 PRECALL                      
+2374 CACHE                        
+2376 CALL                         
+2378 CACHE                        
+2380 CACHE                        
+2382 CACHE                        
+2384 CACHE                        
+2386 PRECALL                      
+2388 CACHE                        
+2390 CALL                         
+2392 CACHE                        
+2394 CACHE                        
+2396 CACHE                        
+2398 CACHE                        
+2400 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2402 CACHE                        
+2404 CACHE                        
+2406 CACHE                        
+2408 CACHE                        
+2410 CACHE                        
+2412 LOAD_CONST                   255
+2414 PRECALL                      
+2416 CACHE                        
+2418 CALL                         
+2420 CACHE                        
+2422 CACHE                        
+2424 CACHE                        
+2426 CACHE                        
+2428 PRECALL                      
+2430 CACHE                        
+2432 CALL                         
+2434 CACHE                        
+2436 CACHE                        
+2438 CACHE                        
+2440 CACHE                        
+2442 PRECALL                      
+2444 CACHE                        
+2446 CALL                         
+2448 CACHE                        
+2450 CACHE                        
+2452 CACHE                        
+2454 CACHE                        
+2456 STORE_FAST                   x
+2458 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+2460 CACHE                        
+2462 CACHE                        
+2464 CACHE                        
+2466 CACHE                        
+2468 CACHE                        
+2470 LOAD_GLOBAL                  NULL + c2cext
+2472 CACHE                        
+2474 CACHE                        
+2476 CACHE                        
+2478 CACHE                        
+2480 CACHE                        
+2482 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+2484 CACHE                        
+2486 CACHE                        
+2488 CACHE                        
+2490 CACHE                        
+2492 LOAD_GLOBAL                  NULL + c2cext
+2494 CACHE                        
+2496 CACHE                        
+2498 CACHE                        
+2500 CACHE                        
+2502 CACHE                        
+2504 LOAD_ATTR                    xOOO00O00O0OO0OO000OOOO0O
+2506 CACHE                        
+2508 CACHE                        
+2510 CACHE                        
+2512 CACHE                        
+2514 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2516 CACHE                        
+2518 CACHE                        
+2520 CACHE                        
+2522 CACHE                        
+2524 CACHE                        
+2526 LOAD_FAST                    x
+2528 PRECALL                      
+2530 CACHE                        
+2532 CALL                         
+2534 CACHE                        
+2536 CACHE                        
+2538 CACHE                        
+2540 CACHE                        
+2542 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2544 CACHE                        
+2546 CACHE                        
+2548 CACHE                        
+2550 CACHE                        
+2552 CACHE                        
+2554 LOAD_FAST                    xzzZzzZzZzzzzzZZzZZzzZzZz
+2556 PRECALL                      
+2558 CACHE                        
+2560 CALL                         
+2562 CACHE                        
+2564 CACHE                        
+2566 CACHE                        
+2568 CACHE                        
+2570 PRECALL                      
+2572 CACHE                        
+2574 CALL                         
+2576 CACHE                        
+2578 CACHE                        
+2580 CACHE                        
+2582 CACHE                        
+2584 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2586 CACHE                        
+2588 CACHE                        
+2590 CACHE                        
+2592 CACHE                        
+2594 CACHE                        
+2596 LOAD_CONST                   255
+2598 PRECALL                      
+2600 CACHE                        
+2602 CALL                         
+2604 CACHE                        
+2606 CACHE                        
+2608 CACHE                        
+2610 CACHE                        
+2612 PRECALL                      
+2614 CACHE                        
+2616 CALL                         
+2618 CACHE                        
+2620 CACHE                        
+2622 CACHE                        
+2624 CACHE                        
+2626 PRECALL                      
+2628 CACHE                        
+2630 CALL                         
+2632 CACHE                        
+2634 CACHE                        
+2636 CACHE                        
+2638 CACHE                        
+2640 STORE_FAST                   x
+2642 LOAD_CONST                   226
+2644 LOAD_FAST                    x
+2646 LOAD_FAST                    x
+2648 BINARY_OP                    |
+2650 CACHE                        
+2652 BINARY_OP                    *
+2654 CACHE                        
+2656 LOAD_CONST                   46
+2658 LOAD_FAST                    x
+2660 BINARY_OP                    *
+2662 CACHE                        
+2664 BINARY_OP                    +
+2666 CACHE                        
+2668 LOAD_CONST                   16
+2670 LOAD_FAST                    x
+2672 UNARY_INVERT                 
+2674 BINARY_OP                    *
+2676 CACHE                        
+2678 BINARY_OP                    +
+2680 CACHE                        
+2682 LOAD_FAST                    x
+2684 BINARY_OP                    &
+2686 CACHE                        
+2688 LOAD_CONST                   120
+2690 LOAD_FAST                    x
+2692 LOAD_FAST                    x
+2694 BINARY_OP                    ^
+2696 CACHE                        
+2698 BINARY_OP                    *
+2700 CACHE                        
+2702 BINARY_OP                    +
+2704 CACHE                        
+2706 LOAD_CONST                   153
+2708 LOAD_FAST                    k0
+2710 LOAD_FAST                    k0
+2712 BINARY_OP                    &
+2714 CACHE                        
+2716 BINARY_OP                    *
+2718 CACHE                        
+2720 LOAD_CONST                   241
+2722 LOAD_FAST                    k0
+2724 UNARY_INVERT                 
+2726 BINARY_OP                    *
+2728 CACHE                        
+2730 BINARY_OP                    +
+2732 CACHE                        
+2734 LOAD_CONST                   88
+2736 LOAD_FAST                    k0
+2738 BINARY_OP                    *
+2740 CACHE                        
+2742 BINARY_OP                    +
+2744 CACHE                        
+2746 LOAD_FAST                    k0
+2748 BINARY_OP                    &
+2750 CACHE                        
+2752 BINARY_OP                    |
+2754 CACHE                        
+2756 STORE_FAST                   x
+2758 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+2760 CACHE                        
+2762 CACHE                        
+2764 CACHE                        
+2766 CACHE                        
+2768 CACHE                        
+2770 LOAD_GLOBAL                  NULL + c2cext
+2772 CACHE                        
+2774 CACHE                        
+2776 CACHE                        
+2778 CACHE                        
+2780 CACHE                        
+2782 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+2784 CACHE                        
+2786 CACHE                        
+2788 CACHE                        
+2790 CACHE                        
+2792 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2794 CACHE                        
+2796 CACHE                        
+2798 CACHE                        
+2800 CACHE                        
+2802 CACHE                        
+2804 LOAD_FAST                    x
+2806 PRECALL                      
+2808 CACHE                        
+2810 CALL                         
+2812 CACHE                        
+2814 CACHE                        
+2816 CACHE                        
+2818 CACHE                        
+2820 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2822 CACHE                        
+2824 CACHE                        
+2826 CACHE                        
+2828 CACHE                        
+2830 CACHE                        
+2832 LOAD_CONST                   255
+2834 PRECALL                      
+2836 CACHE                        
+2838 CALL                         
+2840 CACHE                        
+2842 CACHE                        
+2844 CACHE                        
+2846 CACHE                        
+2848 PRECALL                      
+2850 CACHE                        
+2852 CALL                         
+2854 CACHE                        
+2856 CACHE                        
+2858 CACHE                        
+2860 CACHE                        
+2862 PRECALL                      
+2864 CACHE                        
+2866 CALL                         
+2868 CACHE                        
+2870 CACHE                        
+2872 CACHE                        
+2874 CACHE                        
+2876 STORE_FAST                   x
+2878 LOAD_GLOBAL                  NULL + x1I1II111IIIII111I1I11I11
+2880 CACHE                        
+2882 CACHE                        
+2884 CACHE                        
+2886 CACHE                        
+2888 CACHE                        
+2890 LOAD_GLOBAL                  NULL + c2cext
+2892 CACHE                        
+2894 CACHE                        
+2896 CACHE                        
+2898 CACHE                        
+2900 CACHE                        
+2902 LOAD_ATTR                    xO0OO0O0O00OOO0OOO0OO000O
+2904 CACHE                        
+2906 CACHE                        
+2908 CACHE                        
+2910 CACHE                        
+2912 LOAD_GLOBAL                  NULL + c2cext
+2914 CACHE                        
+2916 CACHE                        
+2918 CACHE                        
+2920 CACHE                        
+2922 CACHE                        
+2924 LOAD_ATTR                    x0000OOO0OOO0OOO0OOOO00O0
+2926 CACHE                        
+2928 CACHE                        
+2930 CACHE                        
+2932 CACHE                        
+2934 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2936 CACHE                        
+2938 CACHE                        
+2940 CACHE                        
+2942 CACHE                        
+2944 CACHE                        
+2946 LOAD_FAST                    x
+2948 PRECALL                      
+2950 CACHE                        
+2952 CALL                         
+2954 CACHE                        
+2956 CACHE                        
+2958 CACHE                        
+2960 CACHE                        
+2962 PRECALL                      
+2964 CACHE                        
+2966 CALL                         
+2968 CACHE                        
+2970 CACHE                        
+2972 CACHE                        
+2974 CACHE                        
+2976 LOAD_GLOBAL                  NULL + x1III1III1I1II1I11II11111
+2978 CACHE                        
+2980 CACHE                        
+2982 CACHE                        
+2984 CACHE                        
+2986 CACHE                        
+2988 LOAD_CONST                   255
+2990 PRECALL                      
+2992 CACHE                        
+2994 CALL                         
+2996 CACHE                        
+2998 CACHE                        
+3000 CACHE                        
+3002 CACHE                        
+3004 PRECALL                      
+3006 CACHE                        
+3008 CALL                         
+3010 CACHE                        
+3012 CACHE                        
+3014 CACHE                        
+3016 CACHE                        
+3018 PRECALL                      
+3020 CACHE                        
+3022 CALL                         
+3024 CACHE                        
+3026 CACHE                        
+3028 CACHE                        
+3030 CACHE                        
+3032 STORE_FAST                   x
+3034 LOAD_GLOBAL                  xII1I11II11II1I1II11I1I1I
+3036 CACHE                        
+3038 CACHE                        
+3040 CACHE                        
+3042 CACHE                        
+3044 CACHE                        
+3046 LOAD_FAST                    x
+3048 BINARY_SUBSCR                
+3050 CACHE                        
+3052 CACHE                        
+3054 CACHE                        
+3056 CACHE                        
+3058 LOAD_FAST                    out
+3060 LOAD_FAST                    i
+3062 STORE_SUBSCR                 
+3064 CACHE                        
+3066 EXTENDED_ARG                 1280
+3068 JUMP_BACKWARD                to 168
+3070 LOAD_GLOBAL                  NULL + bytes
+3072 CACHE                        
+3074 CACHE                        
+3076 CACHE                        
+3078 CACHE                        
+3080 CACHE                        
+3082 LOAD_FAST                    out
+3084 PRECALL                      
+3086 CACHE                        
+3088 CALL                         
+3090 CACHE                        
+3092 CACHE                        
+3094 CACHE                        
+3096 CACHE                        
+3098 RETURN_VALUE                 

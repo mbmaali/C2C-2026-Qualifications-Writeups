@@ -1,0 +1,38 @@
+name=x1I1
+argcount=1 posonly=0 kwonly=0 nlocals=1 stack=4 flags=3
+filename='' name='x1I1II111IIIII111I1I11I11' qualname='x1I1II111IIIII111I1I11I11' firstlineno=78
+consts= (None, 'big')
+names= ('int', 'from_bytes')
+varnames= ('b',)
+freevars= ()
+cellvars= ()
+
+INSTRUCTIONS
+0000 RESUME                       
+0002 LOAD_GLOBAL                  int
+0004 CACHE                        
+0006 CACHE                        
+0008 CACHE                        
+0010 CACHE                        
+0012 CACHE                        
+0014 LOAD_METHOD                  from_bytes
+0016 CACHE                        
+0018 CACHE                        
+0020 CACHE                        
+0022 CACHE                        
+0024 CACHE                        
+0026 CACHE                        
+0028 CACHE                        
+0030 CACHE                        
+0032 CACHE                        
+0034 CACHE                        
+0036 LOAD_FAST                    b
+0038 LOAD_CONST                   "big"
+0040 PRECALL                      
+0042 CACHE                        
+0044 CALL                         
+0046 CACHE                        
+0048 CACHE                        
+0050 CACHE                        
+0052 CACHE                        
+0054 RETURN_VALUE                 
