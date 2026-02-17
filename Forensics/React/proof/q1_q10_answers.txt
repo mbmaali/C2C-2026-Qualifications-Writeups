@@ -1,0 +1,10 @@
+Q1: 192.168.56.104
+Q2: 192.168.56.103
+Q3: nmap (top SYN sweep pair=('192.168.56.104', '192.168.56.103'), unique_ports=1000)
+Q4: CVE-2025-55182
+Q5: echo 123 (frame 2419)
+Q6: TrevorC2
+Q7: aa34042ac9c17b459b93c0d49c7124ea
+Q8: /etc/passwd
+Q9: echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIP4L46b5SCsXlizakO+iXIr2pjQ48dryUiX1tCGbzEUZ kali@kali' > /home/daffainfo/.ssh/authorized_keys
+Q10: T1098.004

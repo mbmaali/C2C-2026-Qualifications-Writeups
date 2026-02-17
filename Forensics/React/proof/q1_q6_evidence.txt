@@ -1,0 +1,15 @@
+[Q1/Q2] Source->Destination pairs for attacker POST exploit traffic:
+192.168.56.104	192.168.56.103
+
+[Q3] SYN scan profile (src dst unique_dst_ports syn_count)
+192.168.56.104 192.168.56.103 1000 1012
+192.168.56.103 192.168.56.104 2 3
+
+[Q4/Q5] First malicious Server Action POST frame + extracted execSync command:
+frame 2419
+contains __proto__ + constructor:constructor gadget chain = Next.js Server Action abuse
+first execSync command: echo 123
+
+[Q6] TrevorC2 evidence from solved agent payload:
+agent_has_trevorc2 = True
+agent download frames = request 2702 response 2705
